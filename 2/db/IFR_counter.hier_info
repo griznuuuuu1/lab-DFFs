@@ -1,0 +1,48 @@
+|IFR_counter
+CLK => my_dff:BIT0.CLK
+CLK => my_dff:BIT1.CLK
+CLK => my_dff:BIT2.CLK
+CLK => my_dff:BIT3.CLK
+RST => my_dff:BIT0.RST
+RST => my_dff:BIT1.RST
+RST => my_dff:BIT2.RST
+RST => my_dff:BIT3.RST
+ENA => my_dff:BIT0.ENA
+Q[0] <= my_dff:BIT0.Q
+Q[1] <= my_dff:BIT1.Q
+Q[2] <= my_dff:BIT2.Q
+Q[3] <= my_dff:BIT3.Q
+
+
+|IFR_counter|MY_DFF:BIT0
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|IFR_counter|MY_DFF:BIT1
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|IFR_counter|MY_DFF:BIT2
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|IFR_counter|MY_DFF:BIT3
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

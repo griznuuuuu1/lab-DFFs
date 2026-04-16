@@ -1,0 +1,136 @@
+m255
+K4
+z2
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2
+Eifr_counter
+Z1 w1776375229
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 4
+R0
+Z4 8/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/IFR_counter.vhd
+Z5 F/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/IFR_counter.vhd
+l0
+L4 1
+VF8iddA>Tmo_I<o[H7Y?SZ3
+!s100 U>8>ED;Se50Zi@gBDIkU`1
+Z6 OV;C;2020.1;71
+32
+Z7 !s110 1776375374
+!i10b 1
+Z8 !s108 1776375374.000000
+Z9 !s90 -reportprogress|300|-work|work|/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/IFR_counter.vhd|
+Z10 !s107 /home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/IFR_counter.vhd|
+!i113 1
+Z11 o-work work
+Z12 tExplicit 1 CvgOpt 0
+Agatelevel
+Z13 DEx4 work 6 my_dff 0 22 iIYjPCl:X<EaXX3<k;h=L0
+R2
+R3
+Z14 DEx4 work 11 ifr_counter 0 22 F8iddA>Tmo_I<o[H7Y?SZ3
+!i122 4
+l21
+L14 60
+VNh;]FM0NFMYd]MEfZZ9Ud1
+!s100 f1]XBSZgX0ha7aG;X]DVG1
+R6
+32
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Emy_dff
+Z15 w1774365974
+R2
+R3
+!i122 5
+R0
+Z16 8/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/MY_DFF.vhd
+Z17 F/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/MY_DFF.vhd
+l0
+L4 1
+ViIYjPCl:X<EaXX3<k;h=L0
+!s100 HVK@l[0NNzdZ8oMPH9A4h1
+R6
+32
+R7
+!i10b 1
+R8
+Z18 !s90 -reportprogress|300|-work|work|/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/MY_DFF.vhd|
+Z19 !s107 /home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/MY_DFF.vhd|
+!i113 1
+R11
+R12
+Aproc
+R2
+R3
+R13
+!i122 5
+l16
+Z20 L15 14
+Z21 VLRbMef@e>5:X:=X^:GETL0
+Z22 !s100 ME[JCLfef:kFa0iQ]DYPZ0
+R6
+32
+R7
+!i10b 1
+R8
+R18
+R19
+!i113 1
+R11
+R12
+Etb_ifr_counter
+Z23 w1776375080
+R2
+R3
+!i122 3
+R0
+Z24 8/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/simulation/TB_IFR_counter.vhd
+Z25 F/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/simulation/TB_IFR_counter.vhd
+l0
+L4 1
+Vhf;_8Fi?3CheWFmJGI_hB2
+!s100 M8En2>1RY1oP9iX63k8V41
+R6
+32
+R7
+!i10b 1
+R8
+Z26 !s90 -reportprogress|300|-work|work|/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/simulation/TB_IFR_counter.vhd|
+Z27 !s107 /home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/2/simulation/TB_IFR_counter.vhd|
+!i113 1
+R11
+R12
+Atestbench
+R14
+R2
+R3
+DEx4 work 14 tb_ifr_counter 0 22 hf;_8Fi?3CheWFmJGI_hB2
+!i122 3
+l12
+L7 20
+VD>i65_dc5_oa0J8RL<Ch50
+!s100 7HRb`?___;NMR`_785dBa3
+R6
+32
+R7
+!i10b 1
+R8
+R26
+R27
+!i113 1
+R11
+R12

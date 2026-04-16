@@ -1,0 +1,129 @@
+|C_counter
+CLK => my_dff:CDFF_LOOP:0:C_DFF_CALL.CLK
+CLK => my_dff:CDFF_LOOP:1:C_DFF_CALL.CLK
+CLK => my_dff:CDFF_LOOP:2:C_DFF_CALL.CLK
+CLK => my_dff:CDFF_LOOP:3:C_DFF_CALL.CLK
+CLK => fr_counter:FR_C_CALL.CLK
+RST => OR_RST_C.IN1
+RST => my_dff:CDFF_LOOP:0:C_DFF_CALL.RST
+RST => my_dff:CDFF_LOOP:1:C_DFF_CALL.RST
+RST => my_dff:CDFF_LOOP:2:C_DFF_CALL.RST
+RST => my_dff:CDFF_LOOP:3:C_DFF_CALL.RST
+MAX_C[0] => eq_comp:CONTROL_ENA_DFF.A[0]
+MAX_C[0] => my_dff:CDFF_LOOP:0:C_DFF_CALL.D
+MAX_C[1] => eq_comp:CONTROL_ENA_DFF.A[1]
+MAX_C[1] => my_dff:CDFF_LOOP:1:C_DFF_CALL.D
+MAX_C[2] => eq_comp:CONTROL_ENA_DFF.A[2]
+MAX_C[2] => my_dff:CDFF_LOOP:2:C_DFF_CALL.D
+MAX_C[3] => eq_comp:CONTROL_ENA_DFF.A[3]
+MAX_C[3] => my_dff:CDFF_LOOP:3:C_DFF_CALL.D
+COUNT[0] <= fr_counter:FR_C_CALL.Q[0]
+COUNT[1] <= fr_counter:FR_C_CALL.Q[1]
+COUNT[2] <= fr_counter:FR_C_CALL.Q[2]
+COUNT[3] <= fr_counter:FR_C_CALL.Q[3]
+
+
+|C_counter|eq_comp:CONTROL_ENA_DFF
+A[0] => LAYER0[0].IN0
+A[1] => LAYER0[1].IN0
+A[2] => LAYER0[2].IN0
+A[3] => LAYER0[3].IN0
+B[0] => LAYER0[0].IN1
+B[1] => LAYER0[1].IN1
+B[2] => LAYER0[2].IN1
+B[3] => LAYER0[3].IN1
+COMP <= LAYER3.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|C_counter|eq_comp:CONTROL_RST_COUNT
+A[0] => LAYER0[0].IN0
+A[1] => LAYER0[1].IN0
+A[2] => LAYER0[2].IN0
+A[3] => LAYER0[3].IN0
+B[0] => LAYER0[0].IN1
+B[1] => LAYER0[1].IN1
+B[2] => LAYER0[2].IN1
+B[3] => LAYER0[3].IN1
+COMP <= LAYER3.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|C_counter|MY_DFF:\CDFF_LOOP:0:C_DFF_CALL
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|C_counter|MY_DFF:\CDFF_LOOP:1:C_DFF_CALL
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|C_counter|MY_DFF:\CDFF_LOOP:2:C_DFF_CALL
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|C_counter|MY_DFF:\CDFF_LOOP:3:C_DFF_CALL
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|C_counter|FR_counter:FR_C_CALL
+CLK => my_dff:BIT0.CLK
+CLK => my_dff:BIT1.CLK
+CLK => my_dff:BIT2.CLK
+CLK => my_dff:BIT3.CLK
+RST => my_dff:BIT0.RST
+RST => my_dff:BIT1.RST
+RST => my_dff:BIT2.RST
+RST => my_dff:BIT3.RST
+ENA => my_dff:BIT0.ENA
+Q[0] <= my_dff:BIT0.Q
+Q[1] <= my_dff:BIT1.Q
+Q[2] <= my_dff:BIT2.Q
+Q[3] <= my_dff:BIT3.Q
+
+
+|C_counter|FR_counter:FR_C_CALL|MY_DFF:BIT0
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|C_counter|FR_counter:FR_C_CALL|MY_DFF:BIT1
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|C_counter|FR_counter:FR_C_CALL|MY_DFF:BIT2
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|C_counter|FR_counter:FR_C_CALL|MY_DFF:BIT3
+CLK => Q~reg0.CLK
+RST => Q~reg0.ACLR
+ENA => Q~reg0.ENA
+D => Q~reg0.DATAIN
+Q <= Q~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

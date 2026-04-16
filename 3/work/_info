@@ -1,0 +1,221 @@
+m255
+K4
+z2
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3
+Ec_counter
+Z1 w1776376982
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 11
+R0
+Z4 8/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/C_counter.vhd
+Z5 F/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/C_counter.vhd
+l0
+L4 1
+VZmOz_57W2lcoSLROYLc>a0
+!s100 1Okha`VBbUY=QgX^?VQha0
+Z6 OV;C;2020.1;71
+32
+Z7 !s110 1776377063
+!i10b 1
+Z8 !s108 1776377063.000000
+Z9 !s90 -reportprogress|300|-work|work|/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/C_counter.vhd|
+Z10 !s107 /home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/C_counter.vhd|
+!i113 1
+Z11 o-work work
+Z12 tExplicit 1 CvgOpt 0
+Afunctional
+Z13 DEx4 work 10 fr_counter 0 22 D_9;7aWQF<5_z1cQ]Io8M2
+Z14 DEx4 work 6 my_dff 0 22 iIYjPCl:X<EaXX3<k;h=L0
+Z15 DEx4 work 7 eq_comp 0 22 ?j5K?hDkmc<DQ2[B_d9R_0
+R2
+R3
+Z16 DEx4 work 9 c_counter 0 22 ZmOz_57W2lcoSLROYLc>a0
+!i122 11
+l22
+L15 51
+V>EaR:?on0D^zlaGcHFA=70
+!s100 CK>cJJNj^08?>5AI4]ihf0
+R6
+32
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eeq_comp
+Z17 w1774491585
+R2
+R3
+!i122 12
+R0
+Z18 8/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/eq_comp.vhd
+Z19 F/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/eq_comp.vhd
+l0
+L4 1
+V?j5K?hDkmc<DQ2[B_d9R_0
+!s100 oJ4C7CO13cOZBkX]?3:RY3
+R6
+32
+R7
+!i10b 1
+R8
+Z20 !s90 -reportprogress|300|-work|work|/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/eq_comp.vhd|
+Z21 !s107 /home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/eq_comp.vhd|
+!i113 1
+R11
+R12
+Agatelevel
+R2
+R3
+R15
+!i122 12
+l18
+L13 31
+Vm6G0>aIfgH0V1OeWX3[1h0
+!s100 SKBnS6e1D_1C:;f9_HF=S1
+R6
+32
+R7
+!i10b 1
+R8
+R20
+R21
+!i113 1
+R11
+R12
+Efr_counter
+Z22 w1776371552
+R2
+R3
+!i122 13
+R0
+Z23 8/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/FR_counter.vhd
+Z24 F/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/FR_counter.vhd
+l0
+L4 1
+VD_9;7aWQF<5_z1cQ]Io8M2
+!s100 JRe06Vf:zVTmlMRd30KX@2
+R6
+32
+R7
+!i10b 1
+R8
+Z25 !s90 -reportprogress|300|-work|work|/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/FR_counter.vhd|
+Z26 !s107 /home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/FR_counter.vhd|
+!i113 1
+R11
+R12
+Agatelevel
+R14
+R2
+R3
+R13
+!i122 13
+l19
+L14 56
+V>1[lBGf5OEPlIB]iTS0AD3
+!s100 JM>L4J0?NI2:Higa`z6mD3
+R6
+32
+R7
+!i10b 1
+R8
+R25
+R26
+!i113 1
+R11
+R12
+Emy_dff
+Z27 w1774365974
+R2
+R3
+!i122 14
+R0
+Z28 8/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/MY_DFF.vhd
+Z29 F/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/MY_DFF.vhd
+l0
+L4 1
+ViIYjPCl:X<EaXX3<k;h=L0
+!s100 HVK@l[0NNzdZ8oMPH9A4h1
+R6
+32
+R7
+!i10b 1
+R8
+Z30 !s90 -reportprogress|300|-work|work|/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/MY_DFF.vhd|
+Z31 !s107 /home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/MY_DFF.vhd|
+!i113 1
+R11
+R12
+Aproc
+R2
+R3
+R14
+!i122 14
+l16
+Z32 L15 14
+Z33 VLRbMef@e>5:X:=X^:GETL0
+Z34 !s100 ME[JCLfef:kFa0iQ]DYPZ0
+R6
+32
+R7
+!i10b 1
+R8
+R30
+R31
+!i113 1
+R11
+R12
+Etb_c_counter
+Z35 w1776376935
+R2
+R3
+!i122 10
+R0
+Z36 8/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/simulation/TB_C_counter.vhd
+Z37 F/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/simulation/TB_C_counter.vhd
+l0
+L4 1
+Va=n729VcX<?;7H<o]TjG[0
+!s100 4fWf5eGiBFlMU2bAYKdSZ3
+R6
+32
+R7
+!i10b 1
+Z38 !s108 1776377062.000000
+Z39 !s90 -reportprogress|300|-work|work|/home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/simulation/TB_C_counter.vhd|
+Z40 !s107 /home/griznu1_/Nextcloud/ERR/UNI/5semestre/digitales/labs/4lab/code/3/simulation/TB_C_counter.vhd|
+!i113 1
+R11
+R12
+Atestbench
+R16
+R2
+R3
+DEx4 work 12 tb_c_counter 0 22 a=n729VcX<?;7H<o]TjG[0
+!i122 10
+l12
+L7 35
+VROHkJkAN0E5k25BgXn9cj2
+!s100 k7W=nA6oNW`fo>IF0A0O23
+R6
+32
+R7
+!i10b 1
+R38
+R39
+R40
+!i113 1
+R11
+R12
